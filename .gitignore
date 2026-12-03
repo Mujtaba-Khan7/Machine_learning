@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+.venv/
+# Python
+__pycache__/
+*.pyc
+# Jupyter
+.ipynb_checkpoints/
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+# Secrets
+.env
+# Personal material
+study material/
+# Large data (add as needed)
+*.zip
